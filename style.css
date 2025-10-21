@@ -1,0 +1,518 @@
+/* =========================================
+   CSS VARIABLES – ROOT
+   ========================================= */
+:root {
+  --clr-primary: #667eea;
+  --clr-secondary: #764ba2;
+  --clr-accent: #f093fb;
+  --clr-dark: #0f0f1b;
+  --clr-light: #ffffff;
+  --clr-gray: #e0e0e0;
+  --clr-success: #00c853;
+  --clr-warning: #ffab00;
+  --clr-error: #d50000;
+
+  --font-main: 'Cairo', sans-serif;
+
+  --fs-hero: clamp(2.5rem, 5vw, 4rem);
+  --fs-section: clamp(1.8rem, 4vw, 2.5rem);
+  --fs-level: clamp(1.4rem, 3vw, 1.8rem);
+  --fs-body: 1rem;
+
+  --radius: 1rem;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  --transition: all 0.3s ease;
+}
+
+/* =========================================
+   GLOBAL RESET
+   ========================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  background: linear-gradient(135deg, var(--clr-dark) 0%, #1b1b2f 100%);
+  color: var(--clr-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+/* =========================================
+   MODE TOGGLE BUTTON
+   ========================================= */
+.mode-toggle-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 0.6em 1em;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 999;
+  transition: var(--transition);
+}
+
+.mode-toggle-btn:hover {
+  transform: rotate(30deg);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   HEADER / HERO
+   ========================================= */
+.main-header {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: radial-gradient(circle at 20% 20%, var(--clr-primary), transparent),
+              radial-gradient(circle at 80% 80%, var(--clr-secondary), transparent),
+              var(--clr-dark);
+  position: relative;
+  overflow: hidden;
+}
+
+.main-header::before {
+  content: "";
+  position: absolute;
+  inset: -100px;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="1" fill="%23667eea"/><circle cx="80" cy="80" r="1" fill="%23764ba2"/></svg>');
+  opacity: 0.15;
+  animation: float 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  100% { transform: translate(100px, 100px) rotate(360deg); }
+}
+
+.hero-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--clr-accent);
+  margin-inline: auto;
+  position: relative;
+  z-index: 1;
+  transition: var(--transition);
+}
+
+.hero-img:hover {
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 0 30px var(--clr-accent);
+}
+
+.hero-title {
+  font-size: var(--fs-hero);
+  font-weight: 700;
+  margin-block: 0.5em 0.2em;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 2px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  opacity: 0.85;
+  margin-block-end: 2em;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 0.8em 2em;
+  background: linear-gradient(90deg, var(--clr-primary), var(--clr-accent));
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+  position: relative;
+  z-index: 1;
+}
+
+.cta-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(240, 147, 251, 0.4);
+}
+
+/* =========================================
+   PROGRESS SECTION
+   ========================================= */
+.progress-section {
+  padding-block: 3em 2em;
+  text-align: center;
+}
+
+.progress-bar-wrapper {
+  width: 100%;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-block-start: 1em;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--clr-primary), var(--clr-accent));
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+/* =========================================
+   ROADMAP SECTION
+   ========================================= */
+.roadmap-section {
+  padding-block: 5em 3em;
+}
+
+.level-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  padding: 2em;
+  margin-block-end: 3em;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.level-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--clr-primary), var(--clr-accent));
+}
+
+.level-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.level-header {
+  margin-block-end: 1.5em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.level-title {
+  font-size: var(--fs-level);
+  margin-block-end: 0.3em;
+  color: var(--clr-accent);
+}
+
+.level-desc {
+  opacity: 0.8;
+  flex: 1 1 100%;
+}
+
+/* Checkbox Style */
+.check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--clr-success);
+}
+
+.level-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--clr-success);
+  cursor: pointer;
+}
+
+/* Resources */
+.resources-list {
+  list-style: none;
+  margin-block-end: 2em;
+}
+
+.resource-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  margin-block-end: 0.8em;
+}
+
+.resource-type {
+  background: var(--clr-primary);
+  color: var(--clr-light);
+  padding: 0.2em 0.6em;
+  border-radius: 0.4em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.resource-link {
+  color: var(--clr-accent);
+  transition: var(--transition);
+}
+
+.resource-link:hover {
+  color: var(--clr-light);
+  text-decoration: underline;
+}
+
+/* Project Box */
+.project-box {
+  background: rgba(0, 0, 0, 0.2);
+  border-left: 4px solid var(--clr-success);
+  padding: 1em 1.5em;
+  border-radius: var(--radius);
+}
+
+.project-box h3 {
+  margin-block-end: 0.5em;
+  color: var(--clr-success);
+}
+
+/* =========================================
+   MOTIVATION SECTION
+   ========================================= */
+.motivation-section {
+  padding-block: 4em 3em;
+  text-align: center;
+  background: radial-gradient(circle at center, rgba(240, 147, 251, 0.1), transparent);
+}
+
+.motivation-section h2 {
+  font-size: var(--fs-section);
+  margin-block-end: 1em;
+}
+
+blockquote {
+  font-size: 1.5rem;
+  font-weight: 600;
+  max-width: 600px;
+  margin-inline: auto;
+  position: relative;
+  quotes: "«" "»";
+}
+
+blockquote::before {
+  content: open-quote;
+  font-size: 4rem;
+  position: absolute;
+  left: -30px;
+  top: -20px;
+  opacity: 0.2;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.main-footer {
+  padding-block: 2em;
+  text-align: center;
+  background: #00000020;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.main-footer a {
+  color: var(--clr-accent);
+  margin-inline: 0.5em;
+  transition: var(--transition);
+}
+
+.main-footer a:hover {
+  color: var(--clr-light);
+}
+
+/* =========================================
+   MODAL
+   ========================================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  place-items: center;
+  z-index: 1000;
+}
+
+.modal.show {
+  display: grid;
+}
+
+.modal-content {
+  background: var(--clr-dark);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius);
+  padding: 2em;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  box-shadow: var(--shadow);
+}
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--clr-accent);
+  transition: var(--transition);
+}
+
+.close:hover {
+  color: var(--clr-light);
+}
+
+.modal-link {
+  display: inline-block;
+  margin-block: 1em 0.5em;
+  color: var(--clr-accent);
+  font-weight: 600;
+}
+
+.copy-btn {
+  background: var(--clr-primary);
+  color: var(--clr-light);
+  border: none;
+  padding: 0.5em 1em;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.copy-btn:hover {
+  background: var(--clr-accent);
+}
+
+/* =========================================
+   ANIMATIONS ON SCROLL
+   ========================================= */
+.level-card {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 0.8s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 700px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .level-card {
+    padding: 1.5em;
+  }
+
+  .resource-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   LIGHT MODE
+   ========================================= */
+body.light-mode {
+  --clr-dark: #f5f5f5;
+  --clr-light: #121212;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
+  color: #121212;
+}
+
+body.light-mode .level-card {
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .project-box {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+body.light-mode .modal-content {
+  background: var(--clr-light);
+  color: #121212;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light-mode .mode-toggle-btn {
+  background: rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   3D FLOATING ELEMENTS (Pure CSS)
+   ========================================= */
+.floating {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: var(--clr-accent);
+  border-radius: 50%;
+  opacity: 0.1;
+  animation: float3D 10s infinite ease-in-out;
+  pointer-events: none;
+}
+
+@keyframes float3D {
+  0%, 100% {
+    transform: translateY(0) translateX(0) scale(1);
+  }
+  33% {
+    transform: translateY(-30px) translateX(20px) scale(1.1);
+  }
+  66% {
+    transform: translateY(20px) translateX(-20px) scale(0.9);
+  }
+}

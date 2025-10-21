@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>يوستينا يوسف | من الصفر إلى بطلة الويب</title>
+
+  <!-- Meta -->
+  <meta name="description" content="رحلة يوستينا يوسف في تعلم تطوير الويب خطوة بخطوة من الصفر حتى الاحتراف، بالعربي، مجانًا.">
+  <meta name="keywords" content="يُستينا يوسف, تطوير الويب, رودماب, HTML, CSS, JavaScript, React, Node.js">
+  <meta name="author" content="youstina Youssef">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="يوستينا يوسف | من الصفر إلى بطلة الويب">
+  <meta property="og:description" content="رحلة كاملة لتعلم تطوير الويب بالعربي">
+  <meta property="og:image" content="images/youstina.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- زرار Dark/Light Mode -->
+  <button id="mode-toggle" class="mode-toggle-btn">🌓</button>
+
+  <!-- الهيدر الرئيسي -->
+  <header class="main-header">
+    <div class="container">
+      <img src="images/youstina.jpg" alt="youstina Youssef" class="hero-img">
+      <h1 class="hero-title">يوستينا يوسف</h1>
+      <p class="hero-subtitle" id="typewriter">من الصفر إلى بطلة الويب 🌟</p>
+      <a href="#roadmap" class="cta-button">ابدأ الرحلة</a>
+    </div>
+  </header>
+
+  <!-- شريط التقدم -->
+  <section id="progress-section" class="progress-section">
+    <div class="container">
+      <h2>تقدمك: <span id="progress-text">0%</span></h2>
+      <div class="progress-bar-wrapper">
+        <div id="progress-bar" class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الرودماب -->
+  <section id="roadmap" class="roadmap-section">
+    <div class="container">
+
+      <!-- المستوى 0 -->
+      <article class="level-card" id="level-0">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 0: قبل البداية</h2>
+          <p class="level-desc">فهم أساسي: إيه هو الويب؟ إيه هو الموقع؟ إيه هو الكود؟</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="0">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">فيديو</span>
+              <a class="resource-link" href="https://youtu.be/a1jSDxrb0tw" target="_blank">شرح 10 دقايق لطريقة عمل المواقع</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مقال</span>
+              <a class="resource-link" href="https://blog.khamsat.com/modern-web-design-trends/#web-design-concept" target="_blank">مقدمة مبسطة عن الويب</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">تطبيق</span>
+              <a class="resource-link" href="https://sololearn.com" target="_blank">Sololearn: مقدمة HTML</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>صفحة بسيطة بعنوانك وصورتك باستخدام HTML فقط.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 1 -->
+      <article class="level-card" id="level-1">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 1: HTML</h2>
+          <p class="level-desc">بناء الهيكل، مثل العظام في الجسم.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="1">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">كورس عربي</span>
+              <a class="resource-link" href="https://youtube.com/playlist?list=PLDoPjvoNmBAw_t_XWUFbBX-c9MafPk9ji&si=9fsPQf_j4qxDOSBO" target="_blank">HTML كامل – الزيرو ويب سكول </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مرجع</span>
+              <a class="resource-link" href="https://www.w3schools.com/html/html_intro.asp" target="_blank">W3Schools Arabic</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">تطبيق عملي</span>
+              <a class="resource-link" href="https://replit.com/~" target="_blank">Replit – اكتب الكود من الموبايل</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>صفحة عنك CV باستخدام HTML فقط.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 2 -->
+      <article class="level-card" id="level-2">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 2: CSS</h2>
+          <p class="level-desc">الستايل والتجميل، مثل الدهانات والأثاث.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="2">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">كورس عربي</span>
+              <a class="resource-link" href="https://youtube.com/playlist?list=PLDoPjvoNmBAzjsz06gkzlSrlev53MGIKe&si=Nfh-5zfskP8rgYfb" target="_blank">CSS كامل – الزيرو ويب سكول </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">لعبة</span>
+              <a class="resource-link" href="https://flexboxfroggy.com" target="_blank">Flexbox Froggy</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">أداة</span>
+              <a class="resource-link" href="https://cssbattle.dev" target="_blank">CSSBattle – تحدّى نفسك</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>صمّم نفس صفحة الـ CV بألوان وخطوط وظلال.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 3 -->
+      <article class="level-card" id="level-3">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 3: JavaScript</h2>
+          <p class="level-desc">العقل، اللي يخلي الموقع يفكر ويتفاعل.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="3">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">كورس عربي</span>
+              <a class="resource-link" href="https://youtube.com/playlist?list=PLDoPjvoNmBAx3kiplQR_oeDqLDBUDYwVv&si=EE_fsGLLLrjoazJB" target="_blank">JavaScript كامل – الزيرو ويب سكول </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type"> تطبيق موبايل </span>
+              <a class="resource-link" href="https://www.codecademy.com" target="_blank">codecademy  </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مرجع</span>
+              <a class="resource-link" href="https://developer.mozilla.org/ar/docs/Web/JavaScript" target="_blank">MDN Arabic</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>قائمة مهام تضيف وتشيل وتخزن في المتصفح.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 4 -->
+      <article class="level-card" id="level-4">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 4: Git & GitHub</h2>
+          <p class="level-desc">نظام التحكم في الإصدارات، علشان متضيعش كودك.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="4">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">فيديو </span>
+              <a class="resource-link" href="https://youtu.be/fDkR0TDR9dI" target="_blank">Git & GitHub في 20 دقيقة</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">تطبيق موبايل</span>
+              <a class="resource-link" href="https://github.com/mobile" target="_blank">GitHub Mobile</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مرجع</span>
+              <a class="resource-link" href="https://www.studocu.com/row/document/jamaa%D8%A9-alkahr%D8%A9/software-engineering/git-arabic-cheat-sheet/94961931" target="_blank">مخزن أوامر Git بالعربي</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>ارفع كل مشاريعك السابقة على GitHub.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 5 -->
+      <article class="level-card" id="level-5">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 5: React.js</h2>
+          <p class="level-desc">مكتبة JavaScript لبناء واجهات متقدمة بسهولة.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="5">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">كورس عربي</span>
+              <a class="resource-link" href="https://youtube.com/playlist?list=PLYyqC4bNbCIdSZ-JayMLl4WO2Cr995vyS&si=RwPPoOwvp27X3D2S" target="_blank">React كورس كامل   </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">بيئة عمل</span>
+              <a class="resource-link" href="https://stackblitz.com" target="_blank">StackBlitz – من المتصفح</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">وثائق</span>
+              <a class="resource-link" href="https://ar.reactjs.org" target="_blank">React Docs العربية</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>تطبيق طقس يعرض درجة الحرارة باستخدام API.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 6 -->
+      <article class="level-card" id="level-6">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 6: Backend Basics</h2>
+          <p class="level-desc">تعلم كيف يعمل الخادم وكيف تبني API.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="6">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">كورس عربي</span>
+              <a class="resource-link" href="https://youtube.com/playlist?list=PLQtNtS-WfRa8OF9juY3k6WUWayMfDKHK2&si=Qc0R1mNEuGvzNzZo" target="_blank">Node.js كورس كامل  </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">قاعدة بيانات</span>
+              <a class="resource-link" href="https://mongodb.com" target="_blank">MongoDB Atlas</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مرجع</span>
+              <a class="resource-link" href="https://expressjs.com" target="_blank">Express.js العربية</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>API لمذكرة ملاحظات (CRUD كامل).</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 7 -->
+      <article class="level-card" id="level-7">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 7: Authentication</h2>
+          <p class="level-desc">كيف ت securing الموقع ب login حقيقي.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="7">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">شرح مبسط</span>
+              <a class="resource-link" href="https://youtu.be/B-x7eeYtFIA" target="_blank">JWT  شرح </a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">خدمة جاهزة</span>
+              <a class="resource-link" href="https://firebase.google.com" target="_blank">Firebase Auth</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">مثال عملي</span>
+              <a class="resource-link" href="https://youtu.be/xRptnk_OyTs" target="_blank">React + Firebase Auth</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>تطبيق مهام ب login حقيقي.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 8 -->
+      <article class="level-card" id="level-8">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 8: Deployment</h2>
+          <p class="level-desc">أطلق موقعك على الإنترنت مجانًا.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="8">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">frontend</span>
+              <a class="resource-link" href="https://netlify.com" target="_blank">Netlify</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">backend</span>
+              <a class="resource-link" href="https://render.com" target="_blank">Render</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">موقع دومينات</span>
+              <a class="resource-link" href="https://www.namecheap.com/" target="_blank">namecheap</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>انشر تطبيقك الكامل على الإنترنت وابعت اللينك لصحابك.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 9 -->
+      <article class="level-card" id="level-9">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 9: Testing & Performance</h2>
+          <p class="level-desc">اختبر موقعك وحلّله علشان يكون سريع وآمن.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="9">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">أداة</span>
+              <a class="resource-link" href="https://developer.chrome.com/docs/lighthouse?hl=ar" target="_blank">Lighthouse</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">اختبار</span>
+              <a class="resource-link" href="https://jestjs.io" target="_blank">Jest</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">PWA</span>
+              <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable#installation_from_an_app_store" target="_blank">تحويل الموقع لتطبيق ويب</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>حسّن تطبيقك حتى يحصل على 95+ في Lighthouse.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- المستوى 10 -->
+      <article class="level-card" id="level-10">
+        <header class="level-header">
+          <h2 class="level-title">المستوى 10: Real Client Project</h2>
+          <p class="level-desc">خد عميل حقيقي، حتى لو مجانًا، وطبّق كل حاجة.</p>
+          <label class="check-label">
+            <input type="checkbox" class="level-checkbox" data-level="10">
+            <span class="checkmark"></span>
+            أكملت هذا المستوى
+          </label>
+        </header>
+        <div class="level-content">
+          <ul class="resources-list">
+            <li class="resource-item">
+              <span class="resource-type">مواقع عمل حر</span>
+              <a class="resource-link" href="https://mostaql.com" target="_blank">mostaql</a> –
+              <a class="resource-link" href="https://khamsat.com" target="_blank">خمسات</a> 
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">إدارة المشروع</span>
+              <a class="resource-link" href="https://notion.so" target="_blank">Notion</a> –
+              <a class="resource-link" href="https://trello.com" target="_blank">Trello</a>
+            </li>
+            <li class="resource-item">
+              <span class="resource-type">عقد بسيط</span>
+              <a class="resource-link" href="https://shoghlonline.com/%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%B9%D9%82%D8%AF-%D8%B9%D9%85%D9%84-%D8%AD%D8%B1/" target="_blank">نموذج عربي جاهز</a>
+            </li>
+          </ul>
+          <div class="project-box">
+            <h3>المشروع المطلوب</h3>
+            <p>اتفق مع عميل، وقّع عقد، وسلّم الموقع كامل.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- قسم التحفيز -->
+<section id="motivation" class="motivation-section">
+  <div class="container">
+    <h2>كلمات تحفيزية</h2>
+    <div class="motivation-text">
+      <p>
+        "بُصي… مجال الويب مش سباق جري، دا رحلة طويلة أوي، فيها مطبّات، وفيها لحظات هتحسي إنك مش فاهم حاجة، وإنك بتلفي في دايرة، وإن كل الناس اللي حواليكي سابقاكي. بس صدقيني، مفيش حد بدأ خبير، كل اللي شايفه انهم ناجحين النهارده كانو في يوم مكانك، بيحاولو يفهمو كود مش شغال، وبيشكو في نفسهم.
+
+الموضوع كله إنك تثبتي وقت الشك.
+مش وقت الحماس، وقت الحماس الكل بيشتغل. إنما وقت ما تبصي للكود ومتفهميش، وقت ما تتعبي وتزهقي، وقت ما تحسي إنك مش بتتقدمي — لو كملتي في اللحظة دي، إنت بتبني في نفسك حاجة أقوى من أي كورس أو مهارة… بتبني الصبر، ودا سرّ كل نجاح حقيقي.
+
+المجال دا واسع جدًا، وكل خطوه صغيرة فيه هتفتحلك باب جديد. ممكن تبان بسيطه، بس مع الوقت هتكتشفي إنك بتتطوري من غير ما تحسي. كل سطر كود بتكتبيه، كل مشكلة بتحليها، كل لحظة تعب — دي مش مجرد تفاصيل، دي لبناء في المبنى اللي اسمه "مستقبلك".
+
+افهمي إنك مش بتتعلمي عشان تشتغلي بس، إنت بتتعلمي عشان تبقي شخصية قادرة تخلق حلول، تخلّي فكرتها تبقى موقع، وتبني حاجة الناس تستخدمها.
+ومفيش شعور أعظم من كده.
+
+خليكي دايمًا فاكره الجملة دي:
+
+كل مرة تفكري تسيبي، افتكر ليه بدأتي."
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- الفوتر -->
+  <footer class="main-footer">
+    <div class="container">
+      <p>صُنع بحب أخوي❤️ ليوستينا يوسف – سنة 2025</p>
+      <p>
+        <a href="https://github.com" target="_blank">GitHub</a> |
+        <a href="https://t.me/yourusername" target="_blank">Telegram</a> |
+        <a href="mailto:youstina@example.com">Email</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- الModal -->
+  <div id="resource-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal" class="close">&times;</span>
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
